@@ -7,17 +7,24 @@ In order to design and build a musical robot, one must obtain a myriad of crucia
 ratios relating to various scales and how waveforms propagate and behave in different shaped media.” Eric Singer adds one of the most daunting skills is “learning how to parse a 5000 page industrial supply catalogue.”
 From programming microcontrollers, to programming real-time system code, to using motors, gears and solenoids in conjunction with sensor technology while still having an artistic mind about the look, feel, transportability of the devices being designed, and most importantly, the acoustics and agility for sound making
 in order to create expressive music;
-### 1.  Kind of information sources to be searched 
-## Youtube videos  
-   https://youtu.be/39YUvCqxPSs (Top 10 best arduino music projects)  
-   https://www.youtube.com/watch?v=rwh_acqT6J0 (INSANE Self Playing Musical Instruments And Robots Playing Instruments Videos)  
-   https://www.youtube.com/watch?v=z5ofDFLyTWQ (M2M Challenge: Arduino Musical Robots) 
+## 1.  Kind of information sources to be searched 
+### Youtube videos  
+   1. https://www.youtube.com/watch?v=rwh_acqT6J0 ( Robots Playing Instruments Videos)  
+ Using the vs1053 codec chip it has a MIDI player built into it (and can play most any audio file- MP3, AAC, Ogg Vorbis, WMA, MIDI, FLAC, WAV. it can also record). Just send serial data to it, and it outputs stereo audio. 
+
+   2. https://www.youtube.com/watch?v=z5ofDFLyTWQ (M2M Challenge: Arduino Musical Robots)  
+    Georgia Tech’s Robotic Musicians and Musical Cyborgs features Shimon, the robotic marimba player, alongside other robotic musicians and a drummer who wears an assistive robotic drumming prosthesis. Shimon utilizes artificial intelligence and creativity algorithms that push musical experiences and outcomes to uncharted domains.
   
-  4. https://www.youtube.com/watch?v=DBqdnujBSpI (Robot Guitar - Arduino )  
+  3. https://www.youtube.com/watch?v=DBqdnujBSpI (Robot Guitar - Arduino )  
      The device is a robot that can play a fully automated acustic guitar. 
 The commands are transmitted by an android smartphone,that by the means of a terminal Bluetooth send the code to Arduino, this code corresponds to the song to perform. Arduino decodes the received code and processes the program corresponding to one of the tasks stored in memory, providing the actuators (motor steppers and servomotors) the necessary instructions for the correct function of the robot. The guitar is placed horizontally on a smooth and regular surface where all the handcrafted supports are to support the various actuators. 
 
-   5. https://www.youtube.com/watch?v=derm_641ILo (Robot drummer controlled by Ableton Arduino with MAX) 
+   4. https://www.youtube.com/watch?v=derm_641ILo (Robot drummer controlled by Ableton Arduino with MAX) 
+      This is a robot which plays drum according to the command given by arduino mega.It uses mechanical components such as stepper motors, gears, arm.
+
+  5. https://www.youtube.com/watch?v=Ttm62RBdOuo (Coke piano launchpad)
+     This is coke piano/launchpad. Built using an arduino mega and a python script, with the PyAudio library. Basically, the launchpad can play any sound loop in .wav, so I added some samples and some piano sounds.
+The hardware (the protoboard with the arduino and components) is made of lots of transistors for 'body signal' amplification, so the coke I touched activates the transistor (BC548B NPN). The cokes are plugged in directly to the transistor's base with an wire. Then the arduino reads the data and sends it via serial to the python script. 
       
 ## Publications
    Bretan M and Weinberg G > **"**A survey of Robotic Musicianship** "**  
