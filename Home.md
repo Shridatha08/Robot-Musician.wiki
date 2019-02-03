@@ -33,7 +33,17 @@ The hardware (the protoboard with the arduino and components) is made of lots of
 2.https://www.researchgate.net/publication/228798965_Integrating_hyperinstruments_musical_robots_machine_musicianship_for_North_Indian_classical_music  
  Integrating hyperinstruments, musical robots & machine musicianship for North Indian classical music.This describes a system enabling a human to perform music with a robot in real-time, in the context of North Indian classical music. Modify a traditional acoustic sitar into a hyperinstrument in order to capture performance gestures for musical analysis. A custom built four-armed robotic Indian drummer was built using a microchip, solenoids, aluminum and
 folk frame drums. Algorithms written towards “intelligent” machine musicianship are described. The final goal of this
-research is to have a robotic drummer accompany a professional human sitar player live in performance.
+research is to have a robotic drummer accompany a professional human sitar player live in performance. 
+
+### Webpages related to the problem  
+     https://www.instructables.com/id/Arduino-Drum-Man/ 
+     https://www.instructables.com/id/How-to-make-a-RockBand-Guitar-playing-Robot/ 
+     https://makezine.com/projects/make-robotic-drum-using-arduino-uno/ 
+     https://arduino.stackexchange.com/questions/12228/beginner-arduino-project-drumming-robot 
+     https://www.freetronics.com.au/blogs/news/6597687-make-your-own-arduino-controlled-robotic-drum-kit#.XFHIlB7hWDY 
+     https://forum.arduino.cc/index.php?topic=404505.0 
+
+
    
       
 ### Publications
