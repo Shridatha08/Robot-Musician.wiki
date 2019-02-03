@@ -1,4 +1,4 @@
-# Table 1 Information Collected by various sources 
+# Table 1:  Information Collected by various sources 
   |Sl.no|Components used|Mechanism /principle identified|Links|
   |-----|---------------|-------------------------------|-----| 
   ||Electronics/Mechanical||| 
