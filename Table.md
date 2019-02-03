@@ -1,6 +1,6 @@
 # Table 1:  Information Collected by various sources 
   |Sl.no|Components/parts used|Mechanism /principle identified|Links|
-  |-----|-----------------------|--------------------------------------|----------| 
+  |-----|---------------------|-----------------------------|-----| 
   ||Electronics/Mechanical||| 
   |1|Arduino mega | Arduino is an open source microcontroller which can be programmed , erased and reprogrammed at any instant of time. Introduced in 2005 the Arduino platform was designed to provide an inexpensive  and easy way for hobbyists, students and professionals to create devices that interact with their environment using sensors and actuators .Based on simple microcontroller boards it is an open source computing platform.|www.forum.arduino.cc| 
   |2| DC motor|A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment |https://www.electronics-tutorials.ws/io/io_7.html| 
