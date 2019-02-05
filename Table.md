@@ -20,6 +20,7 @@ image[2].robot drum
 image[3].drumbot 
 
 ![screenshot - 05-02-2019 10_58_05](https://user-images.githubusercontent.com/47130704/52254730-23138c80-2935-11e9-9949-7af13850ee68.png)
-
+( Robots Playing Instruments Videos)
+Using the vs1053 codec chip it has a MIDI player built into it (and can play most any audio file- MP3, AAC, Ogg Vorbis, WMA, MIDI, FLAC, WAV. it can also record). Just send serial data to it, and it outputs stereo audio.
 
 
