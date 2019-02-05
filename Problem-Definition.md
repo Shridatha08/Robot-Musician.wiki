@@ -1,0 +1,34 @@
+### Designers: Soumya,Vinay,Vidya,Shridatha
+### Clients: Prashanth sir
+### Users:  Prashanth sir
+
+|Questions such as|This question helps the designer to|
+|-----------------|-----------------------------------|
+|Which instrument you want to play?||
+|Do you want your robot to perform various tasks?||
+|Do you want robot to operate different instruments?||
+|Should your robot be mobile or standstill?|Client's objectives|
+|How many instruments simulateneously you want to play?||
+|In how many days should the robot get ready?|||
+|What should be the price?||
+|What should be the size of robot?||
+|How many minutes do you want the robot to perform?|Constraints|
+|Do you want to record while playing?||
+|Do you want equilizer?||
+|Do you want your robot to look like human?||
+|Do you want your robot to dance along with beats?|Establish Functions| 
+
+### Obtain the information through basic survey and customer interaction and arrive at requirements.  
+
+|Objective and from Lit. Survey|Requirements|
+|------------------------------|------------|
+|Based on client's need robot should perform different instruments|Robot should play instruments like Guitar,Drum|
+|Based on client's need robot should be standstill|Robot should be placed in stand|
+|According to client the robot should be operated for 15 miutes|Robot should function for 15 minutes not less than that|
+|According to client need Beats should be recorded|Recorder with memory storage|
+
+1.1 ### Identify client's objectives
+
+|Sl. no.|Objectives|
+|-------|----------|
+|1|
