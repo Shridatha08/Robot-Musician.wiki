@@ -22,15 +22,22 @@ file "hex_tronik_hx12k.stl" Now you only need 8 screws to screw the top and bott
 If your base is to light drill some hole and glue in some heavy material
 or use some tape.
 
+![](https://media.sandiegoreader.com/img/events/2017/tempdrum.jpg)
+image[2].**Arduino-Controlled Robotic Drum** 
+
+The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do.
+The current plan is to program it with different drum beats and play guitar along with it.
+linear actuators (car door lock motors to be exact) are used, and Arduinos with motor controller shields simply for ease of use and duplication. 
 
 
 
+![screenshot - 05-02-2019 10_58_05](https://user-images.githubusercontent.com/47130704/52254730-23138c80-2935-11e9-9949-7af13850ee68.png) 
+image[3].**Robots Playing Instruments Videos** 
 
+Using the vs1053 codec chip it has a MIDI player built into it (and can play most any audio file- MP3, AAC, Ogg Vorbis, WMA, MIDI, FLAC, WAV. it can also record). Just send serial data to it, and it outputs stereo audio. 
 
-
-
-![screenshot - 05-02-2019 10_58_05](https://user-images.githubusercontent.com/47130704/52254730-23138c80-2935-11e9-9949-7af13850ee68.png)
-( Robots Playing Instruments Videos)
-Using the vs1053 codec chip it has a MIDI player built into it (and can play most any audio file- MP3, AAC, Ogg Vorbis, WMA, MIDI, FLAC, WAV. it can also record). Just send serial data to it, and it outputs stereo audio.
+![](https://cdn.instructables.com/F83/S7V2/I8H6AHQ3/F83S7V2I8H6AHQ3.LARGE.jpg?auto=webp&width=933) 
+image[4].**Robotic Piano Player**  
+Made a simple robotic one finger piano plinker using two servos, Arduino Uno, some aluminum flashing and a fishing pole for the sliding rails. You get a gold star if you can identify the ditties it plays. You probably have to be an old person like me to know a couple of them
 
 
