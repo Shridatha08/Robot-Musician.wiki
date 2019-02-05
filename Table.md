@@ -11,6 +11,21 @@
 
 ## Existing solutions   
 
+![untitled](https://user-images.githubusercontent.com/47130704/52259298-4136b800-2948-11e9-8476-8127a92fab7a.png) 
+image[1].
+ **Xylophone Robot**  
+This is simple 3Dp beginner project for every one that has access to 3D printer.
+Additional what you need is:
+Arduino/Raspberry Pi or any other programmable platform to control servo xylophone or similar instrument (you can also improvise ;
+If you have Servo "hex tronik hx12k" or other same dimensions you can directly print
+file "hex_tronik_hx12k.stl" Now you only need 8 screws to screw the top and bottom servo, and press fit the top servo to bottom servos servo horn. To reduce stress to the servo, the "drumstick" is held only by rubber
+If your base is to light drill some hole and glue in some heavy material
+or use some tape.
+
+
+
+
+
 
 
 
