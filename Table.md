@@ -14,6 +14,7 @@
 ![untitled](https://user-images.githubusercontent.com/47130704/52259298-4136b800-2948-11e9-8476-8127a92fab7a.png) 
 image[1].
  **Xylophone Robot**  
+ 
 This is simple 3Dp beginner project for every one that has access to 3D printer.
 Additional what you need is:
 Arduino/Raspberry Pi or any other programmable platform to control servo xylophone or similar instrument (you can also improvise ;
@@ -38,6 +39,7 @@ Using the vs1053 codec chip it has a MIDI player built into it (and can play mos
 
 ![](https://cdn.instructables.com/F83/S7V2/I8H6AHQ3/F83S7V2I8H6AHQ3.LARGE.jpg?auto=webp&width=933) 
 image[4].**Robotic Piano Player**  
+
 Made a simple robotic one finger piano plinker using two servos, Arduino Uno, some aluminum flashing and a fishing pole for the sliding rails. You get a gold star if you can identify the ditties it plays. You probably have to be an old person like me to know a couple of them
 
 
