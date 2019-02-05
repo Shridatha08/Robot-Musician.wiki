@@ -62,7 +62,19 @@ Based on the information gathered through interaction with client, initial surve
  Design a robot which can play musical instruments by its own to entertain audience  
 
 ### 1.3 Identify Constraints 
+  Cost should not exceed 2500rs 
+  Robot should not play more than 15 minutes
 
+_Problem definition version 1.2_ 
 
+Design a robot which can play instrument for 15 minutes and the cost should not exceed 2500rs.
+
+### Establish functions 
+1. The robot should record the beats 
+2. The robot should store the recordings.
+3. The robot should contain equiliser. 
+
+_Problem definition version 1.3_  
+ Design a robot which can play instruments for 15 minutes and which can record and store the beats and it contains equiliser and max cost should be 2500rs. 
 
 
