@@ -27,8 +27,13 @@
 |According to client the robot should be operated for 15 miutes|Robot should function for 15 minutes not less than that|
 |According to client need Beats should be recorded|Recorder with memory storage|
 
-1.1 ### Identify client's objectives
+### 1.1 Identify client's objectives
+Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
 |Sl. no.|Objectives|
 |-------|----------|
-|1|
+|1| Playing variety of instruments|
+|2| Robot should stand still|
+|3| Robot should function for 15 minutes|
+|4| Robot should have inbuilt storage with recording|
+
