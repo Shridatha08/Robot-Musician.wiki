@@ -41,8 +41,8 @@ Prepare a list of design objectives priority among various is set through a tech
 
 |Objectives|Variety|Stand still|Time|storage/recording|Score| 
 |----------|-------|-----------|----|-----------------|-----|
-|Variety|**|
-|Stand still||**|
-|Time|||**|
-|storage/recording||||**|
+|Variety|***|0|1|0|1|
+|Stand still|1|***|1|1|3|
+|Time|1|0|***|1|2|
+|storage/recording|0|0|0|***|0|
 
