@@ -8,23 +8,40 @@ ratios relating to various scales and how waveforms propagate and behave in diff
 From programming microcontrollers, to programming real-time system code, to using motors, gears and solenoids in conjunction with sensor technology while still having an artistic mind about the look, feel, transportability of the devices being designed, and most importantly, the acoustics and agility for sound making
 in order to create expressive music.
 ## 1.  Kind of information sources to be searched 
-### Youtube videos  
-   1. https://www.youtube.com/watch?v=rwh_acqT6J0 ( Robots Playing Instruments Videos)  
- Using the vs1053 codec chip it has a MIDI player built into it (and can play most any audio file- MP3, AAC, Ogg Vorbis, WMA, MIDI, FLAC, WAV. it can also record). Just send serial data to it, and it outputs stereo audio. 
+## Existing solutions   
 
-   2. https://www.youtube.com/watch?v=z5ofDFLyTWQ (M2M Challenge: Arduino Musical Robots)  
-    Georgia Tech’s Robotic Musicians and Musical Cyborgs features Shimon, the robotic marimba player, alongside other robotic musicians and a drummer who wears an assistive robotic drumming prosthesis. Shimon utilizes artificial intelligence and creativity algorithms that push musical experiences and outcomes to uncharted domains.
-  
-  3. https://www.youtube.com/watch?v=DBqdnujBSpI (Robot Guitar - Arduino )  
-     The device is a robot that can play a fully automated acustic guitar. 
-The commands are transmitted by an android smartphone,that by the means of a terminal Bluetooth send the code to Arduino, this code corresponds to the song to perform. Arduino decodes the received code and processes the program corresponding to one of the tasks stored in memory, providing the actuators (motor steppers and servomotors) the necessary instructions for the correct function of the robot. The guitar is placed horizontally on a smooth and regular surface where all the handcrafted supports are to support the various actuators. 
+![untitled](https://user-images.githubusercontent.com/47130704/52259298-4136b800-2948-11e9-8476-8127a92fab7a.png) 
+image[1].
+ **Xylophone Robot**  
+ 
+This is simple 3Dp beginner project for every one that has access to 3D printer.
+Additional what you need is:
+Arduino/Raspberry Pi or any other programmable platform to control servo xylophone or similar instrument (you can also improvise ;
+If you have Servo "hex tronik hx12k" or other same dimensions you can directly print
+file "hex_tronik_hx12k.stl" Now you only need 8 screws to screw the top and bottom servo, and press fit the top servo to bottom servos servo horn. To reduce stress to the servo, the "drumstick" is held only by rubber
+If your base is to light drill some hole and glue in some heavy material
+or use some tape.
 
-   4. https://www.youtube.com/watch?v=derm_641ILo (Robot drummer controlled by Ableton Arduino with MAX) 
-      This is a robot which plays drum according to the command given by arduino mega.It uses mechanical components such as stepper motors, gears, arm.
+![](https://media.sandiegoreader.com/img/events/2017/tempdrum.jpg)
+image[2].**Arduino-Controlled Robotic Drum** 
 
-  5. https://www.youtube.com/watch?v=Ttm62RBdOuo (Coke piano launchpad)
-     This is coke piano/launchpad. Built using an arduino mega and a python script, with the PyAudio library. Basically, the launchpad can play any sound loop in .wav, so I added some samples and some piano sounds.
-The hardware (the protoboard with the arduino and components) is made of lots of transistors for 'body signal' amplification, so the coke I touched activates the transistor (BC548B NPN). The cokes are plugged in directly to the transistor's base with an wire. Then the arduino reads the data and sends it via serial to the python script. 
+The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do.
+The current plan is to program it with different drum beats and play guitar along with it.
+linear actuators (car door lock motors to be exact) are used, and Arduinos with motor controller shields simply for ease of use and duplication. 
+
+
+
+![screenshot - 05-02-2019 10_58_05](https://user-images.githubusercontent.com/47130704/52254730-23138c80-2935-11e9-9949-7af13850ee68.png) 
+image[3].**Robots Playing Instruments Videos** 
+
+Using the vs1053 codec chip it has a MIDI player built into it (and can play most any audio file- MP3, AAC, Ogg Vorbis, WMA, MIDI, FLAC, WAV. it can also record). Just send serial data to it, and it outputs stereo audio. 
+
+![](https://cdn.instructables.com/F83/S7V2/I8H6AHQ3/F83S7V2I8H6AHQ3.LARGE.jpg?auto=webp&width=933) 
+image[4].**Robotic Piano Player**  
+
+Made a simple robotic one finger piano plinker using two servos, Arduino Uno, some aluminum flashing and a fishing pole for the sliding rails. You get a gold star if you can identify the ditties it plays. You probably have to be an old person like me to know a couple of them
+
+
 
 ### Articles related 
 1. https://www.electronicspecifier.com/robotics/the-robot-musicians  
