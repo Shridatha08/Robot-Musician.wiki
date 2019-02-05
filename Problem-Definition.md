@@ -28,12 +28,21 @@
 |According to client need Beats should be recorded|Recorder with memory storage|
 
 ### 1.1 Identify client's objectives
-Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
 
 |Sl. no.|Objectives|
 |-------|----------|
 |1| Playing variety of instruments|
 |2| Robot should stand still|
 |3| Robot should function for 15 minutes|
-|4| Robot should have inbuilt storage with recording|
+|4| Robot should have inbuilt storage with recording| 
+
+### 1.2 Prioritize the identified design objectives 
+Prepare a list of design objectives priority among various is set through a technique called Pairwise Comparision Chart (PCC)
+
+|Objectives|Variety|Stand still|Time|storage/recording| 
+|----------|-------|-----------|----|-----------------|
+|Variety||||||
+|Stand still|
+|Time|
+|storage/recording|
 
