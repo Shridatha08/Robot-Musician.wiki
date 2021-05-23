@@ -1,6 +1,6 @@
-### Designers: Soumya,Vinay,Vidya,Shridatha
-### Clients: Prashanth sir
-### Users:  Prashanth sir
+### Designers: Shridatha,Soumya,Vinay,Vidya
+### Clients: Prashanth N
+### Users:  Prashanth N
 
 |Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
